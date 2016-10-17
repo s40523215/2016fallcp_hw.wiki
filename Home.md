@@ -22,3 +22,4 @@ print (thetext)
 #第四週
 利用shareX和Viemo來拍攝影片
 #第五週
+proxy設定proxy.mde.tw 3128
