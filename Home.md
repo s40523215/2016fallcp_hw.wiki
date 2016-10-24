@@ -25,7 +25,8 @@ print (thetext)
 proxy設定proxy.mde.tw 3128
 #第六週
 leo程式
-ctrl+U可向上移動
+CTRL+U可向上移動
+CTRL+D可向下移動
 CTRL+B可執行
 CTRL+I增加子節點
 CTRL+R向右
